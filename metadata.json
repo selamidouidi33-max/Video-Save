@@ -1,0 +1,6 @@
+{
+  "name": "Kholoud Save",
+  "description": "تطبيق سريع وعصري بوضع داكن لتحميل الفيديوهات والصوتيات ومعاينتها وإدارة التحميلات محلياً مع دعم المشاركة السريعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
